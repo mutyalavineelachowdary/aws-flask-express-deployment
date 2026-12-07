@@ -7,7 +7,7 @@ This project contains the complete source code and documentation for deploying a
 
 ## Directory Structure
 ```
-AWS_YourName/
+AWS_Vineela/
 ├── AWS_Deployment_Report.docx  # Editable Microsoft Word submission document
 ├── AWS_Deployment_Report.md    # Markdown version of submission documentation
 ├── README.md                   # Project overview & local test guide
@@ -30,9 +30,3 @@ To test the entire stack locally prior to AWS deployment:
 docker-compose up --build
 ```
 Access the application at `http://localhost:3000`.
-
-## Submission Instructions
-1. Replace `YourName` in the folder and zip name with your actual name (e.g. `AWS_JohnDoe`).
-2. Open `AWS_Deployment_Report.docx` (or `.md`), replace placeholders (`[EDIT HERE]`), and paste your AWS screenshots.
-3. Push this code to your GitHub repository and insert your repo link.
-4. Compress the folder into `AWS_YourName.zip` and submit.
